@@ -1,32 +1,17 @@
-Salut, moi c'est Minhaj 👋
+# Salut, moi c’est Minhaj 👋
 
-Développeur Full Stack — React Native & React · Je transforme des idées en applications livrées, du design à la production.
+Je développe des sites web avec **Next.js** et des applications mobiles avec **React Native**. Je travaille sur tout le projet, des premières maquettes à la mise en ligne.
 
-🔭 Actuellement : je développe Luxa, une application mobile de gestion de budget disponible sur iOS et bientôt sur Android.
+[Voir mon portfolio](https://www.minhajshafiq.com/) · [LinkedIn](https://www.linkedin.com/in/minhajshafiq/) · [Me contacter](mailto:contact@minhajshafiq.com)
 
-📱 Luxa — mon projet phare
+## Mes projets
 
-Application de gestion de budget intelligente : transactions récurrentes, statistiques, notifications.
+- **Minhaj Web Studio** — Je crée et j’entretiens des sites pour les professionnels. Mon point de départ : qu’est-ce qu’un visiteur doit pouvoir faire facilement depuis son téléphone ?
+- **[Luxa](https://github.com/minhajshafiq/luxa-landingpage)** — Une application de gestion de budget pour suivre ses dépenses, retrouver ses paiements récurrents et recevoir des rappels. Ce dépôt présente le site de l’application.
+- **[Mon portfolio](https://github.com/minhajshafiq/my-portfolio)** — Un site bilingue français–anglais construit avec Next.js et TypeScript. Le code montre comment je gère les traductions et les pages de projets.
 
-Stack : React Native · Expo · TypeScript · Supabase (Edge Functions)
+## Mes outils
 
-🛠️ Ma stack
-
-
-Mobile : React Native, Expo
-Web : React, Next.js, Tailwind CSS
-Back-end : Supabase, Spring Boot, Node.js, PostgreSQL
-Qualité : Cypress, JUnit, Cucumber
-CI/CD : GitHub Actions, Docker
-
-
-💼 En ce moment
-
-
-🎓 Mastère Expert Lead Développeur Fullstack (Bac+5) en alternance dès octobre 2026 — je recherche mon entreprise d'accueil
-💻 Disponible pour des missions freelance web & mobile
-
-
-📫 Me contacter
-
-Portfolio · LinkedIn · Malt · contact@minhajshafiq.com
+- **Web et mobile** : React, Next.js, TypeScript, Tailwind CSS, React Native, Expo
+- **Serveur et données** : Node.js, Spring Boot, Supabase, PostgreSQL
+- **Tests et déploiement** : Cypress, JUnit, Cucumber, GitHub Actions, Docker
